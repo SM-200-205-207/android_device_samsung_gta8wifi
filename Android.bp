@@ -159,18 +159,12 @@ install_symlink {
 cc_library_shared {
     name: "libui_shim_gta8wifi",
     srcs: ["shim/gbm_shim.cpp"],
-    shared_libs: ["libui", "libcutils", "libutils", "android.hardware.graphics.common-V5-ndk"],
     vendor: true,
 }
 
 cc_library_shared {
     name: "libc2_shim_gta8wifi",
     srcs: ["shim/c2_shim.cpp"],
-    shared_libs: ["libcodec2_vndk", "libcodec2_soft_common", "libutils", "libcutils", "liblog", "libhardware"],
-    include_dirs: [
-        "frameworks/av/media/codec2/vndk/include",
-        "frameworks/av/media/codec2/core/include",
-    ],
     compile_multilib: "64",
     vendor: true,
 }
