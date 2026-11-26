@@ -63,6 +63,7 @@ PRODUCT_CHARACTERISTICS := tablet
 
 # Rootdir
 PRODUCT_PACKAGES += \
+    install-recovery.sh \
     log_to_csv.sh \
     loading.sh \
     para.sh \
@@ -206,7 +207,6 @@ PRODUCT_COPY_FILES += \
     device/samsung/gta8wifi/vendor_fixes/etc/init/lights-default-sec.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/lights-default-sec.rc \
     device/samsung/gta8wifi/vendor_fixes/etc/init/vendor-power-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor-power-default.rc
 
-PRODUCT_COPY_FILES += device/samsung/gta8wifi/vendor_fixes/ueventd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/ueventd.rc
 PRODUCT_COPY_FILES += frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.biometrics.face.xml
 
 PRODUCT_COPY_FILES += \
