@@ -1,6 +1,5 @@
 # Radio
 persist.vendor.radio.mdrec.simpin.cache=0
-ro.telephony.se.enable=true
 
 # Miscellaneous
 keyguard.no_require_sim=true

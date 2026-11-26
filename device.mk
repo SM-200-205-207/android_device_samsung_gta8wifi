@@ -94,7 +94,8 @@ PRODUCT_COPY_FILES += device/samsung/gta8wifi/sepolicy/vendor/vendor_service_con
 $(call inherit-product, vendor/samsung/gta8wifi/gta8wifi-vendor.mk)
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/fstab.ums512_25c10:$(TARGET_COPY_OUT_RAMDISK)/fstab.ums512_25c10
+    $(LOCAL_PATH)/rootdir/etc/fstab.ums512_25c10:$(TARGET_COPY_OUT_RAMDISK)/fstab.ums512_25c10 \
+    $(LOCAL_PATH)/rootdir/etc/fstab.ums512_25c10:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.ums512_25c10
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \

@@ -50,11 +50,8 @@ drm.service.enabled=true
 media.stagefright.thumbnail.prefer_hw_codecs=true
 
 # Radio
-persist.radio.multisim.config=ssss
 persist.vendor.radio.atfwd.start=false
-persist.vendor.radio.phone_count=1
 ro.radio.noril=yes
-ro.telephony.default_network=9
 
 # Miscellaneous
 dalvik.vm.lockprof.threshold=500

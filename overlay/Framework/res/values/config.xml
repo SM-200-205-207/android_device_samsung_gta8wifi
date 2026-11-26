@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <bool name="config_voice_capable">false</bool>
+    <bool name="config_sms_capable">false</bool>
+    <bool name="config_mobile_data_capable">false</bool>
     <bool name="config_supportDoubleTapWake">true</bool>
     <bool name="config_automatic_brightness_available">true</bool>
     <bool name="config_enableWifiDisplay">true</bool>
@@ -37,16 +40,8 @@
         <item>96.75</item>
         <item>111.8</item>
         <item>144.3</item>
-        <item>144.3</item>
-        <item>144.3</item>
-        <item>144.3</item>
-        <item>144.3</item>
         <item>260.0</item>
-        <item>288.5</item>
         <item>302.0</item>
-        <item>308.7</item>
-        <item>315.4</item>
-        <item>330.0</item>
         <item>363.6</item>
         <item>366.6</item>
     </array>
