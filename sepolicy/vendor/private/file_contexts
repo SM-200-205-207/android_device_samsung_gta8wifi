@@ -1354,3 +1354,6 @@
 /(vendor|system/vendor)/bin/hw/vendor\.gta8wifi\.power-aot    u:object_r:hal_power_default_exec:s0
 /vendor/bin/hw/android\.hardware\.biometrics\.face-service\.samsung u:object_r:hal_face_default_exec:s0
 /vendor/bin/hw/android.hardware.bluetooth.audio-service-aidl	u:object_r:hal_audio_default_exec:s0
+# Samsung root mount points declared in BOARD_ROOT_EXTRA_FOLDERS (mnt_vendor_file keeps file_type-only semantics for init mounton and 30.0.cil compat)
+/optics(/.*)?	u:object_r:mnt_vendor_file:s0
+/prism(/.*)?	u:object_r:mnt_vendor_file:s0
