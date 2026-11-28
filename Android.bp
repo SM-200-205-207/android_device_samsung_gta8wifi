@@ -165,6 +165,8 @@ cc_library_shared {
 cc_library_shared {
     name: "libc2_shim_gta8wifi",
     srcs: ["shim/c2_shim.cpp"],
+    header_libs: ["libcodec2_vndk_headers", "libcodec2_headers"],
+    shared_libs: ["libcodec2_vndk", "libutils", "libcutils", "liblog"],
     compile_multilib: "64",
     vendor: true,
 }
