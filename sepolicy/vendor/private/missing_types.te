@@ -481,3 +481,4 @@ type ylog_lite_cli_exec, file_type, vendor_file_type;
 type ylog_lite_exec, file_type, vendor_file_type;
 type ylogbuffer_device, dev_type;
 type zram_block_device, dev_type;
+type zram_data_file, file_type, data_file_type, core_data_file_type;
