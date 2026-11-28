@@ -131,14 +131,6 @@
         <name>android.hardware.power</name>
         <fqname>IPower/default</fqname>
     </hal>
-    <hal format="aidl">
-        <name>android.hardware.security.keymint</name>
-        <fqname>IKeyMintDevice/default</fqname>
-    </hal>
-    <hal format="aidl">
-        <name>vendor.lineage.health</name>
-        <fqname>IChargingControl/default</fqname>
-    </hal>
     <hal format="hidl">
         <name>android.hardware.sensors</name>
         <transport>hwbinder</transport>
@@ -313,14 +305,5 @@
             <instance>default</instance>
         </interface>
         <fqname>@1.0::IWcnVendorInterface/default</fqname>
-    </hal>
-    <hal format="hidl">
-        <name>android.hardware.power.stats</name>
-        <transport>hwbinder</transport>
-        <version>1.0</version>
-        <interface>
-            <name>IPowerStats</name>
-            <instance>default</instance>
-        </interface>
     </hal>
 </manifest>
