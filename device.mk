@@ -107,9 +107,10 @@ PRODUCT_COPY_FILES += \
 
 # Compatibility matrix
 DEVICE_COMPATIBILITY_MATRIX_FILE := device/samsung/gta8wifi/vintf/compatibility_matrix.device.xml
-DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := device/samsung/gta8wifi/vintf/compatibility_matrix.framework.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/samsung/gta8wifi/vintf/compatibility_matrix.framework.xml
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/samsung/gta8wifi/vintf/device_framework_matrix.xml
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/samsung/gta8wifi/vintf/compatibility_matrix.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += vendor/lineage/config/device_framework_matrix.xml
 
 PRODUCT_PACKAGES += \
     gta8wifi_symlink_firmware_audio_structure \
