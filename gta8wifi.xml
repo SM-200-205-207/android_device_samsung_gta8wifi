@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <remote name="github" fetch="https://github.com" />
+  <remote name="github-gta8" fetch="https://github.com" />
 
   <!-- Samsung Galaxy Tab A8 10.5" Wi-Fi (SM-X200 / gta8wifi) -->
   <!-- Device Tree -->
-  <project path="device/samsung/gta8wifi" name="SM-200-205-207/android_device_samsung_gta8wifi" revision="lineage-21" remote="github" />
+  <project path="device/samsung/gta8wifi" name="SM-200-205-207/android_device_samsung_gta8wifi" revision="lineage-21" remote="github-gta8" />
 
   <!-- Proprietary Vendor Tree -->
-  <project path="vendor/samsung/gta8wifi" name="SM-200-205-207/proprietory-vendor-smx200-gta8wifi" revision="lineage-21" remote="github" />
+  <project path="vendor/samsung/gta8wifi" name="SM-200-205-207/proprietory-vendor-smx200-gta8wifi" revision="lineage-21" remote="github-gta8" />
 
   <!-- Kernel Source Tree -->
-  <project path="kernel/samsung/gta8wifi" name="SM-200-205-207/android-kernel-smx200-gta8wifi" revision="lineage-21" remote="github" />
+  <project path="kernel/samsung/gta8wifi" name="SM-200-205-207/android-kernel-smx200-gta8wifi" revision="lineage-21" remote="github-gta8" />
 
   <!-- Hardware / SPRD HAL dependencies -->
-  <project path="hardware/sprd" name="sprd-oss-devs/android_hardware_sprd" revision="lineage-21" remote="github" />
+  <project path="hardware/sprd" name="sprd-oss-devs/android_hardware_sprd" revision="lineage-21" remote="github-gta8" />
 </manifest>
