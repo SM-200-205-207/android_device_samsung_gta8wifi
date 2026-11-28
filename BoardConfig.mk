@@ -192,7 +192,8 @@ TARGET_LD_SHIM_LIBS := \
     /vendor/lib/libstagefright_sprd_mpeg4dec.so|libui_shim_gta8wifi.so \
     /vendor/lib/libstagefright_sprd_mpeg4enc.so|libui_shim_gta8wifi.so \
     /vendor/lib/libstagefright_sprd_vp9dec.so|libui_shim_gta8wifi.so \
-    /vendor/lib/libstagefright_sprd_vpxdec.so|libui_shim_gta8wifi.so
+    /vendor/lib/libstagefright_sprd_vpxdec.so|libui_shim_gta8wifi.so \
+    /vendor/bin/hw/samsung.software.media.c2@1.0-service|libavservices_minijail.so
 
 include vendor/samsung/gta8wifi/BoardConfigVendor.mk
 
