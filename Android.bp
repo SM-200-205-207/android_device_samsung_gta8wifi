@@ -159,13 +159,25 @@ install_symlink {
 cc_library_shared {
     name: "libui_shim_gta8wifi",
     srcs: ["shim/gbm_shim.cpp"],
+    header_libs: [
+        "libui_headers",
+        "libhardware_headers",
+        "libnativebase_headers",
+        "libnativewindow_headers",
+    ],
+    shared_libs: [
+        "libui",
+        "libutils",
+        "libbase",
+        "liblog",
+    ],
     vendor: true,
 }
 
 cc_library_shared {
     name: "libc2_shim_gta8wifi",
     srcs: ["shim/c2_shim.cpp"],
-    header_libs: ["libcodec2_vndk_headers", "libcodec2_headers"],
+    header_libs: ["libcodec2_vndk_headers", "libcodec2_headers", "libhardware_headers"],
     shared_libs: ["libcodec2_vndk", "libutils", "libcutils", "liblog"],
     compile_multilib: "64",
     vendor: true,

@@ -181,7 +181,18 @@ TARGET_NO_TELEPHONY := true
 TARGET_LD_SHIM_LIBS := \
     /vendor/lib/hw/hwcomposer.ums512.so|libui_shim_gta8wifi.so \
     /vendor/lib64/hw/hwcomposer.ums512.so|libui_shim_gta8wifi.so \
-    /vendor/lib/hw/camera.ums512.so|libui_shim_gta8wifi.so
+    /vendor/lib/hw/camera.ums512.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_av1dec.so|libui_shim_gta8wifi.so \
+    /vendor/lib64/libstagefright_sprd_av1dec.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_deintl.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_h264dec.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_h264enc.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_h265dec.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_h265enc.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_mpeg4dec.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_mpeg4enc.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_vp9dec.so|libui_shim_gta8wifi.so \
+    /vendor/lib/libstagefright_sprd_vpxdec.so|libui_shim_gta8wifi.so
 
 include vendor/samsung/gta8wifi/BoardConfigVendor.mk
 
