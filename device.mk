@@ -169,7 +169,7 @@ PRODUCT_PACKAGES += \
     vendor.sprd.hardware.broadcastradio@2.0-service \
     vendor.unisoc.hardware.power-V1-ndk_platform \
     vendor.unisoc.hardware.power-service \
-    wpa_supplicant
+    wpa_supplicant_vnd
 
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 
