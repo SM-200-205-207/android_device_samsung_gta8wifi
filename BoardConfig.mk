@@ -54,6 +54,7 @@ BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 BOARD_KERNEL_SEPARATED_DTBO := true
 BOARD_DTBOIMG_PARTITION_SIZE := 8388608
+BOARD_DTBO_CFG := $(DEVICE_PATH)/dtbo.cfg
 BOARD_INCLUDE_RECOVERY_DTBO := true
 TARGET_KERNEL_CONFIG := gta8wifi_eur_open_defconfig
 TARGET_KERNEL_SOURCE := kernel/samsung/gta8wifi
@@ -64,12 +65,9 @@ TARGET_KERNEL_ADDITIONAL_FLAGS := \
     BSP_BUILD_FAMILY=sharkl5Pro \
     BSP_BUILD_ANDROID_OS=y \
     BSP_BUILD_DT_OVERLAY=y \
-    HOST_LOADLIBES="-lyaml" \
-    HOSTCFLAGS="-fuse-ld=lld -Wno-unused-command-line-argument" \
     KCFLAGS="-Wno-error"
 
-# Kernel - prebuilt
-TARGET_FORCE_PREBUILT_KERNEL := false
+# Kernel - prebuilt (leave TARGET_FORCE_PREBUILT_KERNEL unset for inline build)
 ifeq ($(TARGET_FORCE_PREBUILT_KERNEL),true)
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/Image
 TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilts/dtb.img
