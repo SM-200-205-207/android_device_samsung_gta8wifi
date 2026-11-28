@@ -87,7 +87,7 @@ PRODUCT_PACKAGES_EXCLUDE_32BIT += \
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    device/samsung/gta8wifi
 
 # Inherit the proprietary files
 PRODUCT_COPY_FILES += device/samsung/gta8wifi/sepolicy/vendor/vendor_service_contexts:$(TARGET_COPY_OUT_VENDOR)/etc/selinux/vendor_service_contexts
@@ -95,21 +95,21 @@ PRODUCT_COPY_FILES += device/samsung/gta8wifi/sepolicy/vendor/vendor_service_con
 $(call inherit-product, vendor/samsung/gta8wifi/gta8wifi-vendor.mk)
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/fstab.ums512_25c10:$(TARGET_COPY_OUT_RAMDISK)/fstab.ums512_25c10 \
-    $(LOCAL_PATH)/rootdir/etc/fstab.ums512_25c10:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.ums512_25c10
+    device/samsung/gta8wifi/rootdir/etc/fstab.ums512_25c10:$(TARGET_COPY_OUT_RAMDISK)/fstab.ums512_25c10 \
+    device/samsung/gta8wifi/rootdir/etc/fstab.ums512_25c10:$(TARGET_COPY_OUT_VENDOR)/etc/fstab.ums512_25c10
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
-    $(LOCAL_PATH)/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
+    device/samsung/gta8wifi/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
+    device/samsung/gta8wifi/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/rootdir/etc/init.recovery.ums512_25c10.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.ums512_25c10.rc
+    device/samsung/gta8wifi/rootdir/etc/init.recovery.ums512_25c10.rc:$(TARGET_COPY_OUT_RECOVERY)/root/init.recovery.ums512_25c10.rc
 
 # Compatibility matrix
-DEVICE_COMPATIBILITY_MATRIX_FILE := $(LOCAL_PATH)/vintf/compatibility_matrix.device.xml
-DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := $(LOCAL_PATH)/vintf/compatibility_matrix.framework.xml
-DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(LOCAL_PATH)/vintf/device_framework_matrix.xml
-DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(LOCAL_PATH)/vintf/compatibility_matrix.xml
+DEVICE_COMPATIBILITY_MATRIX_FILE := device/samsung/gta8wifi/vintf/compatibility_matrix.device.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE := device/samsung/gta8wifi/vintf/compatibility_matrix.framework.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/samsung/gta8wifi/vintf/device_framework_matrix.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/samsung/gta8wifi/vintf/compatibility_matrix.xml
 
 PRODUCT_PACKAGES += \
     gta8wifi_symlink_firmware_audio_structure \
@@ -210,13 +210,13 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/android.hardware.biometrics.face.xml
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/sepolicy/system_ext/mapping/30.0.system.cil:$(TARGET_COPY_OUT_SYSTEM)/etc/selinux/mapping/30.0.cil \
-    $(LOCAL_PATH)/sepolicy/system_ext/mapping/30.0.system_ext.cil:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/selinux/mapping/30.0.cil
+    device/samsung/gta8wifi/sepolicy/system_ext/mapping/30.0.system.cil:$(TARGET_COPY_OUT_SYSTEM)/etc/selinux/mapping/30.0.cil \
+    device/samsung/gta8wifi/sepolicy/system_ext/mapping/30.0.system_ext.cil:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/selinux/mapping/30.0.cil
 
 PRODUCT_PACKAGES += \
-    android.hardware.security.keymint-service.nonsecure \
+    android.hardware.security.keymint-service \
     android.hardware.hardware_keystore.xml \
-    com.android.hardware.gatekeeper.nonsecure
+    android.hardware.gatekeeper@1.0-service.software
 
 $(call inherit-product, device/samsung/gta8wifi/vendor_fixes/seccomp_policy/seccomp.mk)
 $(call inherit-product, device/samsung/gta8wifi/vendor_fixes/keymaster/keymaster.mk)
